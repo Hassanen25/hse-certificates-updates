@@ -1,1 +1,11 @@
-{"build":42,"version":"v1p42","url":"https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p42/v1p42.zip","sha256":"45a968f31eb54a724ef7bb6abca5b1aedc02fcfc092db8f35f0b9350abf459d9","size":4005289,"notes":["Settings shows the build number at the bottom of the screen: Build v1p42, 29 Dec 2026.","The update now prepares correctly every time, including after a failed attempt.","Nothing else changed."]}
+{
+  "build": 43,
+  "version": "v1p43",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p43/v1p43.zip",
+  "sha256": "2f3ec6475357959f5a4848d92e9cbcc1e504e19856d122242f1d257f779a5774",
+  "size": 4005297,
+  "notes": [
+    "Settings shows the build number at the bottom of the screen: Build v1p43 . 29 Dec 2026.",
+    "Nothing else changed."
+  ]
+}
