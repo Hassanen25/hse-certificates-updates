@@ -1,11 +1,11 @@
 {
-  "build": 43,
-  "version": "v1p43",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p43/v1p43.zip",
-  "sha256": "2f3ec6475357959f5a4848d92e9cbcc1e504e19856d122242f1d257f779a5774",
-  "size": 4005297,
+  "build": 46,
+  "version": "v1p46",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p46/v1p46.zip",
+  "sha256": "ef3715c667228a7e41ee93a17dd3a3d166ce6dc2867475d126505ebb67abd3bc",
+  "size": 4006749,
   "notes": [
-    "Settings shows the build number at the bottom of the screen: Build v1p43 . 29 Dec 2026.",
-    "Nothing else changed."
+    "This build arrived through the app's own Update button: it downloaded itself, checked the file, closed, put the new version in place and reopened on its own.",
+    "Settings shows Build v1p46 at the bottom, and Check for updates answers straight away."
   ]
 }
