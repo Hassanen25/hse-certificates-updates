@@ -1,11 +1,11 @@
 {
-  "build": 52,
-  "version": "v1p52",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p52/v1p52.zip",
-  "sha256": "aad6665cd1f90cda0228aa006b9d3d720e2bf1e8d5609b4e7590b15990ab8cfc",
-  "size": 4011832,
+  "build": 53,
+  "version": "v1p53",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p53/v1p53.zip",
+  "sha256": "089e6f65b6031de89ec3a28cbc30bc36e87fcebd07ca7b6b0aa4dbcce1205461",
+  "size": 4011920,
   "notes": [
-    "Nothing changed except the build number: this is the same app as v1p51, so the Update button itself is the only thing being tested.",
-    "Settings shows Build v1p52 at the bottom."
+    "No windows from the update any more: the download, the install step and the fallback all start hidden, so the only thing you see is the app's own Update box.",
+    "Settings shows Build v1p53."
   ]
 }
