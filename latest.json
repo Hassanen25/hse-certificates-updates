@@ -1,11 +1,11 @@
 {
-  "build": 48,
-  "version": "v1p48",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p48/v1p48.zip",
-  "sha256": "29b024d462642d527439b20e0b0a2ce8157b0cf1a599862b106bbc56218576ba",
-  "size": 4008560,
+  "build": 50,
+  "version": "v1p50",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p50/v1p50.zip",
+  "sha256": "5615df85376cbcaf70b1e6c7386cc7dec9522c0ca315dfa07ccbe4954d33c52a",
+  "size": 4010894,
   "notes": [
-    "This build arrived through the app's own Update button: it downloaded itself, checked the file, put the new version in place and reopened on its own.",
-    "Nothing changed in this build except the build number. Settings shows Build v1p48 at the bottom."
+    "Nothing changed except the build number: this is the same app as v1p49, so the Update button itself is the only thing being tested.",
+    "Settings shows Build v1p50 at the bottom."
   ]
 }
