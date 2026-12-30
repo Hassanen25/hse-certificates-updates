@@ -1,12 +1,13 @@
 {
-  "build": 54,
-  "version": "v1p54",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p54/v1p54.zip",
-  "sha256": "dc9956e4b9def34186e0a6f8f2a2134c4832feddb42ff325051b5975ea80c8af",
-  "size": 4013774,
+  "build": 55,
+  "version": "v1p55",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p55/v1p55.zip",
+  "sha256": "9e5d6d9f71ba44717fd7bb00c4e88e7a7a41e25aa430bc40388124289c5a7daf",
+  "size": 4015065,
   "notes": [
-    "New on the dashboard: a row of circles, one for each certificate type, showing its name and compliance percentage with the colours around the circle. It sits below the summary tiles and the rig cards.",
-    "Tap a circle for two choices: Safety Pact (that certificate for the people signed on) or Certificates (everybody). If nobody in the Safety Pact needs it, only Certificates appears.",
-    "Settings shows Build v1p54. Nothing else changed."
+    "No black console window during an update, and nothing left on your screen to close. The new version starts on its own, so closing any window cannot close the app.",
+    "New on the dashboard: a Compliance by certificate panel, laid out like the Rig compliance one. Each certificate shows its ring, the people count, and how many are valid, expired, missing or due soon, four cards per row.",
+    "Tap a card for two choices: Safety Pact, for the people signed on to it, or Certificates, for everybody. If nobody in the Safety Pact needs that certificate, only Certificates appears.",
+    "Settings shows Build v1p55. Nothing else changed."
   ]
 }
