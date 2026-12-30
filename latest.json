@@ -1,11 +1,12 @@
 {
-  "build": 53,
-  "version": "v1p53",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p53/v1p53.zip",
-  "sha256": "089e6f65b6031de89ec3a28cbc30bc36e87fcebd07ca7b6b0aa4dbcce1205461",
-  "size": 4011920,
+  "build": 54,
+  "version": "v1p54",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p54/v1p54.zip",
+  "sha256": "dc9956e4b9def34186e0a6f8f2a2134c4832feddb42ff325051b5975ea80c8af",
+  "size": 4013774,
   "notes": [
-    "No windows from the update any more: the download, the install step and the fallback all start hidden, so the only thing you see is the app's own Update box.",
-    "Settings shows Build v1p53."
+    "New on the dashboard: a row of circles, one for each certificate type, showing its name and compliance percentage with the colours around the circle. It sits below the summary tiles and the rig cards.",
+    "Tap a circle for two choices: Safety Pact (that certificate for the people signed on) or Certificates (everybody). If nobody in the Safety Pact needs it, only Certificates appears.",
+    "Settings shows Build v1p54. Nothing else changed."
   ]
 }
