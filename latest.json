@@ -1,12 +1,12 @@
 {
-  "build": 56,
-  "version": "v1p56",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p56/v1p56.zip",
-  "sha256": "cb9f5a85833c5b3a6d5e10d1d24c1a6d458b2274c812eaf752d6192da122bffc",
-  "size": 4015990,
+  "build": 57,
+  "version": "v1p57",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p57/v1p57.zip",
+  "sha256": "7216a7dba4c453d50684e87ac8a15e4fb4de82cb2e552d1c6a6a9b8e497c51f8",
+  "size": 4016413,
   "notes": [
-    "No black window when the app starts. The update check no longer opens a console window, so nothing appears on screen at startup or during an update.",
-    "Nothing else changed: same screens, same certificates, same printing, same update button.",
-    "Settings shows Build v1p56."
+    "Fixes the Windows Script Host error box that v1p56 could show: \"Type mismatch: 'CInt'\". The helper script no longer converts text to a number and can no longer raise a message box at all.",
+    "The app no longer depends on that helper to reopen itself after an update, and if the hidden start ever fails the update falls back by itself and still completes.",
+    "Settings shows Build v1p57. Nothing else changed."
   ]
 }
