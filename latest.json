@@ -1,13 +1,12 @@
 {
-  "build": 55,
-  "version": "v1p55",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p55/v1p55.zip",
-  "sha256": "9e5d6d9f71ba44717fd7bb00c4e88e7a7a41e25aa430bc40388124289c5a7daf",
-  "size": 4015065,
+  "build": 56,
+  "version": "v1p56",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p56/v1p56.zip",
+  "sha256": "cb9f5a85833c5b3a6d5e10d1d24c1a6d458b2274c812eaf752d6192da122bffc",
+  "size": 4015990,
   "notes": [
-    "No black console window during an update, and nothing left on your screen to close. The new version starts on its own, so closing any window cannot close the app.",
-    "New on the dashboard: a Compliance by certificate panel, laid out like the Rig compliance one. Each certificate shows its ring, the people count, and how many are valid, expired, missing or due soon, four cards per row.",
-    "Tap a card for two choices: Safety Pact, for the people signed on to it, or Certificates, for everybody. If nobody in the Safety Pact needs that certificate, only Certificates appears.",
-    "Settings shows Build v1p55. Nothing else changed."
+    "No black window when the app starts. The update check no longer opens a console window, so nothing appears on screen at startup or during an update.",
+    "Nothing else changed: same screens, same certificates, same printing, same update button.",
+    "Settings shows Build v1p56."
   ]
 }
