@@ -1,12 +1,13 @@
 {
-  "build": 57,
-  "version": "v1p57",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p57/v1p57.zip",
-  "sha256": "7216a7dba4c453d50684e87ac8a15e4fb4de82cb2e552d1c6a6a9b8e497c51f8",
-  "size": 4016413,
+  "build": 58,
+  "version": "v1p58",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p58/v1p58.zip",
+  "sha256": "30502e51725d01eaa1d2453a17e0ac5cc93aa4625196ed9c553dee1e4e460f9f",
+  "size": 4017252,
   "notes": [
-    "Fixes the Windows Script Host error box that v1p56 could show: \"Type mismatch: 'CInt'\". The helper script no longer converts text to a number and can no longer raise a message box at all.",
-    "The app no longer depends on that helper to reopen itself after an update, and if the hidden start ever fails the update falls back by itself and still completes.",
-    "Settings shows Build v1p57. Nothing else changed."
+    "New screen: Training Coach Report, in the sidebar under Courses, for admins only. It builds a multi-page PDF report: a report period with shortcuts, a summary box with its own formatting toolbar, Courses statistics with the columns and courses you pick, and one page per course with its own Valid / Due soon / Due now / Expired filter.",
+    "Page 1 is the cream editorial layout: title, your name, the report period, the summary, then the Courses statistics table at the bottom.",
+    "The certificate pages use the same look, and when a course runs onto a second page the header and column row repeat with the numbering carrying on.",
+    "Settings shows Build v1p58. Nothing else changed."
   ]
 }
