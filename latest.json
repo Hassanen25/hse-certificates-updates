@@ -1,13 +1,12 @@
 {
-  "build": 58,
-  "version": "v1p58",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p58/v1p58.zip",
-  "sha256": "30502e51725d01eaa1d2453a17e0ac5cc93aa4625196ed9c553dee1e4e460f9f",
-  "size": 4017252,
+  "build": 59,
+  "version": "v1p59",
+  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p59/v1p59.zip",
+  "sha256": "2db2dcd227c3ebbf81a9c3d1a0f971fa5853f1827518c1d6dd7c4d2e8b76ee36",
+  "size": 4016928,
   "notes": [
-    "New screen: Training Coach Report, in the sidebar under Courses, for admins only. It builds a multi-page PDF report: a report period with shortcuts, a summary box with its own formatting toolbar, Courses statistics with the columns and courses you pick, and one page per course with its own Valid / Due soon / Due now / Expired filter.",
-    "Page 1 is the cream editorial layout: title, your name, the report period, the summary, then the Courses statistics table at the bottom.",
-    "The certificate pages use the same look, and when a course runs onto a second page the header and column row repeat with the numbering carrying on.",
-    "Settings shows Build v1p58. Nothing else changed."
+    "Training Coach Report, page 1: the Courses statistics table now sits straight under the summary, so a short summary gives you the title, the summary and the table on one page with no empty band in the middle. When the summary is long enough to fill the page, the table is pushed down to the bottom half by itself.",
+    "The statistics table's column headings no longer run into each other.",
+    "Settings shows Build v1p59. Nothing else changed."
   ]
 }
