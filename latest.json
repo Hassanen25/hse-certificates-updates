@@ -1,13 +1,15 @@
 {
- "build": 62,
- "version": "v1p62",
- "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p62/v1p62.zip",
- "sha256": "c2d55a01e98ad73e33a02305e1317de6baf088aeada01d1904a16b98c0bfb7d2",
- "size": 4026094,
+ "build": 63,
+ "version": "v1p63",
+ "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p63/v1p63.zip",
+ "sha256": "ac705bdd275ab1068c07f47daca024645a7580aecf48725b69913b73b11cbaec",
+ "size": 4025865,
  "notes": [
-  "Fixes the update box that said the downloaded file was damaged and left the app on the old version: the app now reads and checks the downloaded file itself, inside the app, instead of asking a hidden PowerShell and reading its answer back, and it waits and tries again when Windows keeps a freshly downloaded file locked for a moment.",
-  "If the file really does not match, the app downloads it one more time by itself before saying anything, and if it still cannot be installed the box shows the size that arrived against the size it expected.",
-  "The status pills in the Training Coach Report no longer split onto two lines.",
-  "Nothing else changed. Settings shows Build v1p62."
+  "The Training Coach Report now follows the two design pages you sent: the navy header block with the gold line above the title, the gold report-period pill, the white page, the gold rules and the same type and spacing, on page 1 and on every course page.",
+  "Courses Statistics has a TOTAL column that adds up only the columns you have switched on; if TOTAL is the only column left it shows the full total.",
+  "Course names stand on their own in that table: the small valid-2-years line under each name is gone.",
+  "The column is called Due soon, the same word the rest of the program uses.",
+  "Every course page ends with CHECKED BY and APPROVED BY lines.",
+  "Nothing else changed. Settings shows Build v1p63."
  ]
 }
