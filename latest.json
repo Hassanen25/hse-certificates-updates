@@ -1,13 +1,13 @@
 {
- "build": 61,
- "version": "v1p61",
- "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p61/v1p61.zip",
- "sha256": "4fedde509ec63ea2419459e3413652f839903f2e25df951687109af41f613425",
- "size": 4025036,
+ "build": 62,
+ "version": "v1p62",
+ "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p62/v1p62.zip",
+ "sha256": "c2d55a01e98ad73e33a02305e1317de6baf088aeada01d1904a16b98c0bfb7d2",
+ "size": 4026094,
  "notes": [
-  "Training Coach Report: the course pages now use the same navy register style as page 1 - navy header block with the company and HSE department line, the course name in white, the register line under it, and the issued date and page number on the right.",
-  "The filter line sits under the header, and the people table is a register: navy heading row with the gold rule, a navy band per rig with its head count, and the status as a coloured pill (green valid, amber due soon, orange due now, red expired, dark red missing).",
-  "Every page carries the same small footer: your name on the left, HSE Certificates - Training Coach Report - page X of Y on the right, with the gold rule above it.",
-  "Nothing else changed: Missing in the course filter, no All courses row, the flowing table on page 1. Settings shows Build v1p61."
+  "Fixes the update box that said the downloaded file was damaged and left the app on the old version: the app now reads and checks the downloaded file itself, inside the app, instead of asking a hidden PowerShell and reading its answer back, and it waits and tries again when Windows keeps a freshly downloaded file locked for a moment.",
+  "If the file really does not match, the app downloads it one more time by itself before saying anything, and if it still cannot be installed the box shows the size that arrived against the size it expected.",
+  "The status pills in the Training Coach Report no longer split onto two lines.",
+  "Nothing else changed. Settings shows Build v1p62."
  ]
 }
