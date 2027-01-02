@@ -1,13 +1,13 @@
 {
-  "build": 60,
-  "version": "v1p60",
-  "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p60/v1p60.zip",
-  "sha256": "1078ba3de8207dc445043f9de5c0ced719d6d5790e752d0c810ae944a2e9fe62",
-  "size": 4017221,
-  "notes": [
-    "Training Coach Report: each course page can now be filtered to Missing, so the people who have no certificate at all are listed - expiry shows a dash and the status shows Missing, and the numbers match the MISSING column of the statistics table.",
-    "Page 1 is the navy register layout again: navy band with the gold rule, the summary, then the Courses statistics table with a navy heading row. It still flows: the table follows the summary and moves down to the bottom half by itself only when the summary is long.",
-    "The All courses total row has been removed from the statistics table.",
-    "Settings shows Build v1p60. Nothing else changed."
-  ]
+ "build": 61,
+ "version": "v1p61",
+ "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p61/v1p61.zip",
+ "sha256": "4fedde509ec63ea2419459e3413652f839903f2e25df951687109af41f613425",
+ "size": 4025036,
+ "notes": [
+  "Training Coach Report: the course pages now use the same navy register style as page 1 - navy header block with the company and HSE department line, the course name in white, the register line under it, and the issued date and page number on the right.",
+  "The filter line sits under the header, and the people table is a register: navy heading row with the gold rule, a navy band per rig with its head count, and the status as a coloured pill (green valid, amber due soon, orange due now, red expired, dark red missing).",
+  "Every page carries the same small footer: your name on the left, HSE Certificates - Training Coach Report - page X of Y on the right, with the gold rule above it.",
+  "Nothing else changed: Missing in the course filter, no All courses row, the flowing table on page 1. Settings shows Build v1p61."
+ ]
 }
