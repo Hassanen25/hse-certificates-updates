@@ -1,15 +1,13 @@
 {
- "build": 63,
- "version": "v1p63",
- "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p63/v1p63.zip",
- "sha256": "ac705bdd275ab1068c07f47daca024645a7580aecf48725b69913b73b11cbaec",
- "size": 4025865,
+ "build": 64,
+ "version": "v1p64",
+ "url": "https://github.com/Hassanen25/hse-certificates-updates/releases/download/v1p64/v1p64.zip",
+ "sha256": "d70bb43160c9a719e6cd0250d822dd2c71a98a7cafac0f92296cc96670142768",
+ "size": 4026454,
  "notes": [
-  "The Training Coach Report now follows the two design pages you sent: the navy header block with the gold line above the title, the gold report-period pill, the white page, the gold rules and the same type and spacing, on page 1 and on every course page.",
-  "Courses Statistics has a TOTAL column that adds up only the columns you have switched on; if TOTAL is the only column left it shows the full total.",
-  "Course names stand on their own in that table: the small valid-2-years line under each name is gone.",
-  "The column is called Due soon, the same word the rest of the program uses.",
-  "Every course page ends with CHECKED BY and APPROVED BY lines.",
-  "Nothing else changed. Settings shows Build v1p63."
+  "Fixes Check for updates: the app was reading the previous session's answer out of its update folder instead of asking the server, because the small result files it uses were never cleared and their names restart at r1 every launch. It could say you were on the latest build while a newer one was published. Those files are now cleared before every check.",
+  "A check that finds nothing newer now names both versions, for example: You are on v1p64. The update server says the newest is v1p64.",
+  "A check that cannot read the server's answer now says so instead of doing nothing.",
+  "Nothing else changed. Settings shows Build v1p64."
  ]
 }
